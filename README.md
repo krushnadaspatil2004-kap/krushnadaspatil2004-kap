@@ -127,7 +127,7 @@ alt="Gmail"/>
   </a>
   
 <a href="https://krushnadaspatil.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=Yellow"
+    <img src="https://img.shields.io/badge/Portfolio-#F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white"
          alt="Portfolio"/>
 </a>
 </div>
